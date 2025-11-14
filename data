@@ -303,7 +303,7 @@ names(x = split(as.data.frame(Test_expr), f = Test_surv$Cohort))
 Test_set = scaleData(data = Test_expr, cohort = Test_surv$Cohort, centerFlags = T, scaleFlags = T)
 # summary(apply(Train_set, 2, var))
 # summary(apply(Test_set, 2, var))
-# lapply(split(as.data.frame(Test_set), Test_surv$Cohort), function(x) summary(apply(x, 2, var))) # 测试scale结果
+# lapply(split(as.data.frame(Test_set), Test_surv$Cohort), function(x) summary(apply(x, 2, var))) 
 
 # Model training and validation -------------------------------------------
 
